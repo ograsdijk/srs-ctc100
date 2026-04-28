@@ -1,0 +1,19 @@
+[project]
+name = "srs-ctc100"
+version = "0.1.0"
+description = "Python driver for the Stanford Research Systems CTC100"
+readme = "README.md"
+authors = [
+    { name = "Olivier Grasdijk", email = "o.grasdijk@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[project.optional-dependencies]
+serial = ["pyserial>=3.5"]
+gpib = ["pyvisa>=1.14"]
+all = ["pyserial>=3.5", "pyvisa>=1.14"]
+
+[build-system]
+requires = ["uv_build>=0.11.1,<0.12.0"]
+build-backend = "uv_build"
